@@ -10644,7 +10644,7 @@
    "date": "2026-12-21T14:24:07+00:00",
    "title": "Report: Abdoulaye Doumbia and Gvidas Gineitis Top Celtic\u2019s January List",
    "url": "https://celtsarehere.com/celtic-doumbia-gineitis-january/",
-   "views": 4100,
+   "views": 4394,
    "type": "player_quotes"
   },
   {
@@ -10653,7 +10653,7 @@
    "date": "2026-12-21T14:51:04+00:00",
    "title": "Luke McCowan\u2019s Game Time Message After Pittodrie Goal",
    "url": "https://celtsarehere.com/luke-mccowan-celtic-game-time/",
-   "views": 573,
+   "views": 579,
    "type": "player_quotes"
   },
   {
@@ -10662,7 +10662,7 @@
    "date": "2026-12-21T15:24:15+00:00",
    "title": "Kyogo\u2019s Vissel Kobe Visit Sparks Return Hopes",
    "url": "https://celtsarehere.com/kyogo-vissel-kobe-visit/",
-   "views": 3389,
+   "views": 3547,
    "type": "player_quotes"
   },
   {
@@ -10671,7 +10671,7 @@
    "date": "2026-12-21T15:52:23+00:00",
    "title": "Roberto Mart\u00ednez Announces Celtic Park Trip",
    "url": "https://celtsarehere.com/roberto-martinez-celtic-motherwell/",
-   "views": 2752,
+   "views": 2777,
    "type": "other"
   },
   {
@@ -10680,7 +10680,7 @@
    "date": "2026-12-21T16:11:29+00:00",
    "title": "More Than 400 Set for Christmas Dinner at Celtic Park",
    "url": "https://celtsarehere.com/celtic-park-christmas-dinner-paradise-pit-stop/",
-   "views": 768,
+   "views": 881,
    "type": "other"
   },
   {
@@ -10689,7 +10689,7 @@
    "date": "2026-12-21T16:49:31+00:00",
    "title": "Hilarious Moment Aberdeen Steward Joins In With Dur\u00e1n Song",
    "url": "https://celtsarehere.com/aberdeen-steward-camilo-duran-song/",
-   "views": 5575,
+   "views": 5643,
    "type": "other"
   },
   {
@@ -10716,7 +10716,7 @@
    "date": "2026-12-21T22:30:33+00:00",
    "title": "Jo\u00ebl van den Berg Reveals Oxlade-Chamberlain\u2019s Half-Time Advice",
    "url": "https://celtsarehere.com/joel-van-den-berg-oxlade-chamberlain-advice/",
-   "views": 1076,
+   "views": 1109,
    "type": "player_quotes"
   },
   {
@@ -10725,7 +10725,7 @@
    "date": "2026-12-21T20:45:09+00:00",
    "title": "How O\u2019Neill Convinced Jo\u00ebl van den Berg to Leave PSV",
    "url": "https://celtsarehere.com/how-oneill-convinced-joel-van-den-berg-to-leave-psv/",
-   "views": 1392,
+   "views": 1402,
    "type": "manager_newsline"
   },
   {
@@ -10734,7 +10734,7 @@
    "date": "2026-12-21T19:17:40+00:00",
    "title": "Kris Boyd Defends Benjamin Nygren After Chris Sutton Criticism",
    "url": "https://celtsarehere.com/benjamin-nygren-kris-boyd-chris-sutton/",
-   "views": 463,
+   "views": 465,
    "type": "pundit_reaction"
   },
   {
@@ -10752,7 +10752,7 @@
    "date": "2026-12-21T20:16:51+00:00",
    "title": "Juli\u00e1n Araujo Passes Monterrey Medical",
    "url": "https://celtsarehere.com/julian-araujo-monterrey-medical/",
-   "views": 487,
+   "views": 492,
    "type": "transfer_in_motion"
   },
   {
@@ -10761,7 +10761,7 @@
    "date": "2026-12-21T21:00:34+00:00",
    "title": "Scott Allan Urges Celtic to Rest Callum McGregor More",
    "url": "https://celtsarehere.com/scott-allan-callum-mcgregor-celtic/",
-   "views": 147,
+   "views": 151,
    "type": "player_quotes"
   }
  ],
@@ -11376,11 +11376,15 @@
   },
   "2026-12-21": {
    "posts": 25,
-   "median": 1076
+   "median": 1109
   },
   "2026-12-22": {
    "posts": 14,
-   "median": 672.5
+   "median": 887.0
+  },
+  "2026-12-23": {
+   "posts": 12,
+   "median": 662.5
   }
  }
 }
