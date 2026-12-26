@@ -10608,7 +10608,7 @@
    "date": "2026-12-20T21:00:11+00:00",
    "title": "Kris Boyd and Paul Hartley Pick Celtic\u2019s Number One",
    "url": "https://celtsarehere.com/viljami-sinisalo-hartley-boyd-celtic/",
-   "views": 606,
+   "views": 608,
    "type": "pundit_reaction"
   },
   {
@@ -10734,7 +10734,7 @@
    "date": "2026-12-21T19:17:40+00:00",
    "title": "Kris Boyd Defends Benjamin Nygren After Chris Sutton Criticism",
    "url": "https://celtsarehere.com/benjamin-nygren-kris-boyd-chris-sutton/",
-   "views": 465,
+   "views": 463,
    "type": "pundit_reaction"
   },
   {
@@ -11372,7 +11372,7 @@
   },
   "2026-12-20": {
    "posts": 23,
-   "median": 606
+   "median": 608
   },
   "2026-12-21": {
    "posts": 25,
@@ -11384,11 +11384,15 @@
   },
   "2026-12-23": {
    "posts": 12,
-   "median": 1245.5
+   "median": 1264.5
   },
   "2026-12-24": {
    "posts": 11,
-   "median": 714
+   "median": 1359
+  },
+  "2026-12-25": {
+   "posts": 4,
+   "median": 368.5
   }
  }
 }
