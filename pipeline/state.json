@@ -10527,7 +10527,7 @@
    "date": "2026-12-20T10:49:28+00:00",
    "title": "Celtic Starting XI vs Aberdeen: Callum McGregor Missing, Tounekti Starts",
    "url": "https://celtsarehere.com/celtic-starting-xi-aberdeen/",
-   "views": 974,
+   "views": 972,
    "type": "starting_xi"
   },
   {
@@ -10608,7 +10608,7 @@
    "date": "2026-12-20T21:00:11+00:00",
    "title": "Kris Boyd and Paul Hartley Pick Celtic\u2019s Number One",
    "url": "https://celtsarehere.com/viljami-sinisalo-hartley-boyd-celtic/",
-   "views": 608,
+   "views": 606,
    "type": "pundit_reaction"
   },
   {
@@ -10734,7 +10734,7 @@
    "date": "2026-12-21T19:17:40+00:00",
    "title": "Kris Boyd Defends Benjamin Nygren After Chris Sutton Criticism",
    "url": "https://celtsarehere.com/benjamin-nygren-kris-boyd-chris-sutton/",
-   "views": 463,
+   "views": 465,
    "type": "pundit_reaction"
   },
   {
@@ -11372,7 +11372,7 @@
   },
   "2026-12-20": {
    "posts": 23,
-   "median": 608
+   "median": 606
   },
   "2026-12-21": {
    "posts": 25,
@@ -11387,12 +11387,16 @@
    "median": 1264.5
   },
   "2026-12-24": {
-   "posts": 11,
-   "median": 1359
+   "posts": 10,
+   "median": 1568.0
   },
   "2026-12-25": {
    "posts": 4,
-   "median": 368.5
+   "median": 433.5
+  },
+  "2026-12-26": {
+   "posts": 20,
+   "median": 774.0
   }
  }
 }
