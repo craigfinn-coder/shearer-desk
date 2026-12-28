@@ -10763,6 +10763,15 @@
    "url": "https://celtsarehere.com/scott-allan-callum-mcgregor-celtic/",
    "views": 151,
    "type": "player_quotes"
+  },
+  {
+   "id": 146899,
+   "day": "2026-12-27",
+   "date": "2026-12-27T20:38:04+00:00",
+   "title": "Martin O\u2019Neill Wants Nicolas K\u00fchn Back at Celtic",
+   "url": "https://celtsarehere.com/oneill-nicolas-kuhn-celtic-loan/",
+   "views": 1238,
+   "type": "manager_presser"
   }
  ],
  "site_by_day": {
@@ -11392,11 +11401,15 @@
   },
   "2026-12-25": {
    "posts": 4,
-   "median": 433.5
+   "median": 438.0
   },
   "2026-12-26": {
    "posts": 20,
-   "median": 774.0
+   "median": 870.0
+  },
+  "2026-12-27": {
+   "posts": 17,
+   "median": 886
   }
  }
 }
