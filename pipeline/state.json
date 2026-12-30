@@ -10770,7 +10770,7 @@
    "date": "2026-12-27T20:38:04+00:00",
    "title": "Martin O\u2019Neill Wants Nicolas K\u00fchn Back at Celtic",
    "url": "https://celtsarehere.com/oneill-nicolas-kuhn-celtic-loan/",
-   "views": 2057,
+   "views": 2102,
    "type": "manager_presser"
   }
  ],
@@ -11409,11 +11409,15 @@
   },
   "2026-12-27": {
    "posts": 17,
-   "median": 1178
+   "median": 1187
   },
   "2026-12-28": {
    "posts": 11,
-   "median": 569
+   "median": 744
+  },
+  "2026-12-29": {
+   "posts": 15,
+   "median": 1321
   }
  }
 }
