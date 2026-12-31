@@ -10772,6 +10772,42 @@
    "url": "https://celtsarehere.com/oneill-nicolas-kuhn-celtic-loan/",
    "views": 2102,
    "type": "manager_presser"
+  },
+  {
+   "id": 146966,
+   "day": "2026-12-30",
+   "date": "2026-12-30T16:03:16+00:00",
+   "title": "Celtic Working on Ebonog Offer, Spiten-Nys\u00e6ter Likely Too Costly",
+   "url": "https://celtsarehere.com/celtic-ebonog-offer-spiten-nysaeter/",
+   "views": 3046,
+   "type": "transfer_in_motion"
+  },
+  {
+   "id": 146970,
+   "day": "2026-12-30",
+   "date": "2026-12-30T17:18:04+00:00",
+   "title": "Celtic Engels Sell-On Unlikely After West Ham Denial",
+   "url": "https://celtsarehere.com/celtic-arne-engels-sell-on-west-ham/",
+   "views": 623,
+   "type": "other"
+  },
+  {
+   "id": 146972,
+   "day": "2026-12-30",
+   "date": "2026-12-30T18:38:52+00:00",
+   "title": "Celtic Team vs Dundee United: Three Changes, Hassan Returns",
+   "url": "https://celtsarehere.com/celtic-team-dundee-united-hassan/",
+   "views": 423,
+   "type": "other"
+  },
+  {
+   "id": 146976,
+   "day": "2026-12-30",
+   "date": "2026-12-30T19:25:09+00:00",
+   "title": "O\u2019Neill Confirms Hassan Has \u2018Sorted\u2019 Celtic Disciplinary Issues",
+   "url": "https://celtsarehere.com/oneill-hassan-disciplinary-celtic/",
+   "views": 382,
+   "type": "manager_newsline"
   }
  ],
  "site_by_day": {
@@ -11413,11 +11449,15 @@
   },
   "2026-12-28": {
    "posts": 11,
-   "median": 744
+   "median": 765
   },
   "2026-12-29": {
    "posts": 15,
-   "median": 1321
+   "median": 1573
+  },
+  "2026-12-30": {
+   "posts": 14,
+   "median": 1296.5
   }
  }
 }
