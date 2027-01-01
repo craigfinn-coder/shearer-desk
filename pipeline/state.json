@@ -10779,7 +10779,7 @@
    "date": "2026-12-30T16:03:16+00:00",
    "title": "Celtic Working on Ebonog Offer, Spiten-Nys\u00e6ter Likely Too Costly",
    "url": "https://celtsarehere.com/celtic-ebonog-offer-spiten-nysaeter/",
-   "views": 3046,
+   "views": 3348,
    "type": "transfer_in_motion"
   },
   {
@@ -10788,7 +10788,7 @@
    "date": "2026-12-30T17:18:04+00:00",
    "title": "Celtic Engels Sell-On Unlikely After West Ham Denial",
    "url": "https://celtsarehere.com/celtic-arne-engels-sell-on-west-ham/",
-   "views": 623,
+   "views": 797,
    "type": "other"
   },
   {
@@ -10797,7 +10797,7 @@
    "date": "2026-12-30T18:38:52+00:00",
    "title": "Celtic Team vs Dundee United: Three Changes, Hassan Returns",
    "url": "https://celtsarehere.com/celtic-team-dundee-united-hassan/",
-   "views": 423,
+   "views": 437,
    "type": "other"
   },
   {
@@ -10806,8 +10806,35 @@
    "date": "2026-12-30T19:25:09+00:00",
    "title": "O\u2019Neill Confirms Hassan Has \u2018Sorted\u2019 Celtic Disciplinary Issues",
    "url": "https://celtsarehere.com/oneill-hassan-disciplinary-celtic/",
-   "views": 382,
+   "views": 473,
    "type": "manager_newsline"
+  },
+  {
+   "id": 147021,
+   "day": "2026-12-31",
+   "date": "2026-12-31T06:48:00+00:00",
+   "title": "Celtic Set for SPFL Away Allocation Punishment",
+   "url": "https://celtsarehere.com/celtic-pyro-away-tickets-tannadice/",
+   "views": 1443,
+   "type": "other"
+  },
+  {
+   "id": 147031,
+   "day": "2026-12-31",
+   "date": "2026-12-30T23:30:00+00:00",
+   "title": "Martin O\u2019Neill Provides Nygren Injury Update",
+   "url": "https://celtsarehere.com/nygren-injury-update-celtic/",
+   "views": 1667,
+   "type": "injury_news"
+  },
+  {
+   "id": 147037,
+   "day": "2026-12-31",
+   "date": "2026-12-31T08:00:08+00:00",
+   "title": "Sebastian Tounekti Surgery Confirmed",
+   "url": "https://celtsarehere.com/tounekti-surgery-confirmed/",
+   "views": 514,
+   "type": "player_quotes"
   }
  ],
  "site_by_day": {
@@ -11453,11 +11480,15 @@
   },
   "2026-12-29": {
    "posts": 15,
-   "median": 1573
+   "median": 1588
   },
   "2026-12-30": {
    "posts": 14,
-   "median": 1296.5
+   "median": 1412.0
+  },
+  "2026-12-31": {
+   "posts": 14,
+   "median": 991.5
   }
  }
 }
